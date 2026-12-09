@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: epub-reader
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn -w 1 --threads 8 -b 0.0.0.0:$PORT web_server:app
+    envVars:
+      - key: EPUB_PIN
+        value: "123456"
