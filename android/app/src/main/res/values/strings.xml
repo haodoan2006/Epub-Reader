@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EPUB Reader</string>
+    <string name="server_url">https://epub-reader-h1pu.onrender.com/</string>
+</resources>
